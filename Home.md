@@ -1,2 +1,3 @@
 Um pequeno teste.
-segunda ppagina
+
+segunda [Segunda pagina](https://github.com/criatividade-digital/futebol/wiki)
